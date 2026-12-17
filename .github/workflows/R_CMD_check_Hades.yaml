@@ -100,6 +100,8 @@ jobs:
         if: runner.os == 'macOS'
         run: covr::codecov()
         shell: Rscript {0}
+        env:
+          CODECOV_TOKEN: ${{ secrets.CODECOV_TOKEN }}
 
   Release:
     needs: R-CMD-Check
