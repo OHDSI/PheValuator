@@ -1,3 +1,15 @@
+PheValuator 2.2.19
+=================
+
+Changes:
+1. Accepted CRAN submission
+
+PheValuator 2.2.18
+=================
+
+Changes:
+1. First CRAN submission 
+
 PheValuator 2.2.17
 =================
 
